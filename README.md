@@ -2,6 +2,24 @@
 
 **MARIB AL MADINA | مأرب المدينة**
 
+
+
+## مكتبة الدليل | Complete learning library
+
+- [الواجهة التوعوية ثنائية اللغة / Visual guide](https://marabelmadennhsanitation.github.io/sewage-pumping-guide/)
+- [الحالات الفرعية – 6 حالات / Six decision cases](SUBSERVICES.md)
+- [مقالات الدعم – 22 مقالاً و5 أدلة إنجليزية / Reference library](SUPPORT-ARTICLES.md)
+- [دليل المناطق – 34 منطقة متخصصة و5 أدلة أوسع / Area directory](AREA-DIRECTORY.md)
+
+![صورة توضيحية لسيارة شفط صرف صحي بجوار فيلا مع خرطوم سحب للبيارة](https://maribsanitation.wordpress.com/wp-content/uploads/2026/10/marib-villa-septic-tank-pumping.webp?w=800)
+
+*صورة توضيحية لسيارة شفط صرف صحي بجوار فيلا مع خرطوم سحب للبيارة — Illustration, not documentation of a specific site.*
+
+![صورة توضيحية لسيارة شفط صرف صحي بجوار منهول خارجي وتجمع مياه الصرف](https://maribsanitation.wordpress.com/wp-content/uploads/2026/10/marib-manhole-sewer-overflow.webp?w=800)
+
+*صورة توضيحية لسيارة شفط صرف صحي بجوار منهول خارجي وتجمع مياه الصرف — Illustration, not documentation of a specific site.*
+
+
 ## دليل أصحاب العقارات
 
 قبل طلب التنكر، تحقّق من نوع النظام: خزان تجميع خاص أم شبكة صرف متصلة؟ لا تُفسّر رائحة منفردة على أنها امتلاء الخزان. إذا ظهر ارتداد في أكثر من مصرف بعد استخدام المياه، سجّل التوقيت وقلّل الاستخدام حتى المعاينة.
