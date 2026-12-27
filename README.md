@@ -40,3 +40,10 @@ A private holding tank and a blocked connecting pipe are different problems. Ide
 Service visits are arranged subject to scope, access, availability and local requirements. These materials are educational and do not replace a site inspection.
 
 تُنسّق الزيارة بعد تأكيد المنطقة ونطاق العمل وإمكانية الوصول والموعد والمتطلبات المحلية. هذا دليل توعوي وليس تشخيصًا للعقار.
+
+
+## Related published educational content | مواد توعوية منشورة ذات صلة
+
+- [YouTube — شفط البيارات: 3 معلومات تجهزها قبل المعاينة](https://www.youtube.com/watch?v=wDtklrOPgKM)
+- [Medium — امتلاء البيارة أم انسداد المجاري؟ دليل شفط مياه الصرف الصحي في الإمارات](https://medium.com/p/7ca21d6c033f)
+- [Pinterest — تسليك المجاري أم شفط البيارات؟ دليل الصرف الصحي في الإمارات الأربع](https://www.pinterest.com/pin/1121537113495424840/)
