@@ -1,2 +1,42 @@
-# sewage-pumping-guide
-MARIB AL MADINA | Bilingual practical guide for private sewage pumping, tanker access and safe inspection in the seven UAE emirates.
+# شفط البيارات ومياه الصرف الصحي في الإمارات | Private sewage pumping
+
+**MARIB AL MADINA | مأرب المدينة**
+
+## دليل أصحاب العقارات
+
+قبل طلب التنكر، تحقّق من نوع النظام: خزان تجميع خاص أم شبكة صرف متصلة؟ لا تُفسّر رائحة منفردة على أنها امتلاء الخزان. إذا ظهر ارتداد في أكثر من مصرف بعد استخدام المياه، سجّل التوقيت وقلّل الاستخدام حتى المعاينة.
+
+### قائمة تجهيز طلب المعاينة
+
+- حدّد الإمارة والمنطقة ونوع العقار، وهل يوجد خزان تجميع خاص معروف.
+- سجّل موعد آخر تفريغ موثّق، وأي رجوع مياه أو بطء في التصريف.
+- وضّح قيود وصول المركبات بالتنسيق مع إدارة المبنى، دون فتح الخزان بنفسك.
+- اطلب تحديد نطاق التفريغ وطريقة التعامل مع المياه وفق المتطلبات المحلية.
+
+**تنبيه:** لا تدخل الخزانات أو غرف التفتيش ولا ترفع الغطاء أو تلمس مياه الصرف. إذا ارتدت المياه، أوقف الاستخدام وابتعد عنها؛ عند رائحة شديدة مفاجئة أو أعراض، غادر المكان واطلب المساعدة من مكان آمن.
+
+## English field checklist
+
+A private holding tank and a blocked connecting pipe are different problems. Identify the system type through property records or the building manager, rather than opening a cover. Document the affected fixtures, timing, last known pumping date, access restrictions and whether more than one unit is affected. Confirm the service scope before arranging a tanker; pumping alone does not diagnose pipe defects. Keep occupants and pets away from backed-up wastewater. Do not enter confined spaces or handle sewage yourself.
+
+## Regional service directory | دليل الخدمات حسب الإمارة
+
+| Emirate / الإمارة | Official service guide / رابط الخدمة |
+|---|---|
+| Dubai / دبي | [Service details / تفاصيل الخدمة](https://maribsanitation.wordpress.com/dubai-sewage-suction-service/) |
+| Sharjah / الشارقة | [Service details / تفاصيل الخدمة](https://maribsanitation.wordpress.com/sewage-suction-sharjah-service/) |
+| Ras Al Khaimah / رأس الخيمة | [Service details / تفاصيل الخدمة](https://maribsanitation.wordpress.com/ras-al-khaimah-sewage-pumping/) |
+| Abu Dhabi / أبوظبي | [Service details / تفاصيل الخدمة](https://mustafahhvghmu-lmpoq.wordpress.com/abu-dhabi-sewage-pumping-guide/) |
+| Ajman / عجمان | [Service details / تفاصيل الخدمة](https://mustafahhvghmu-lmpoq.wordpress.com/ajman-sewage-pumping/) |
+| Umm Al Quwain / أم القيوين | [Service details / تفاصيل الخدمة](https://mustafahhvghmu-lmpoq.wordpress.com/umm-al-quwain-sewage-pumping/) |
+| Fujairah / الفجيرة | [Service details / تفاصيل الخدمة](https://mustafahhvghmu-lmpoq.wordpress.com/fujairah-sewage-pumping/) |
+
+## Official resources | المصادر الرسمية
+
+- [Main website — Dubai, Sharjah and Ras Al Khaimah](https://maribsanitation.wordpress.com/)
+- [Companion website — Abu Dhabi, Ajman, Umm Al Quwain and Fujairah](https://mustafahhvghmu-lmpoq.wordpress.com/)
+- [Verified contact and official links](https://maribalmadinah.link/)
+
+Service visits are arranged subject to scope, access, availability and local requirements. These materials are educational and do not replace a site inspection.
+
+تُنسّق الزيارة بعد تأكيد المنطقة ونطاق العمل وإمكانية الوصول والموعد والمتطلبات المحلية. هذا دليل توعوي وليس تشخيصًا للعقار.
