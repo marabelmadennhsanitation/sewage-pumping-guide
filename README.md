@@ -65,3 +65,13 @@ Service visits are arranged subject to scope, access, availability and local req
 - [YouTube — شفط البيارات: 3 معلومات تجهزها قبل المعاينة](https://www.youtube.com/watch?v=wDtklrOPgKM)
 - [Medium — امتلاء البيارة أم انسداد المجاري؟ دليل شفط مياه الصرف الصحي في الإمارات](https://medium.com/p/7ca21d6c033f)
 - [Pinterest — تسليك المجاري أم شفط البيارات؟ دليل الصرف الصحي في الإمارات الأربع](https://www.pinterest.com/pin/1121537113495424840/)
+
+
+## منشورات إضافية حسب الخدمة | Published educational posts
+
+روابط مباشرة إلى مواد مأرب المدينة المنشورة؛ لا تعد تشخيصًا أو دليلًا على تنفيذ أعمال بعقار بعينه.
+
+- [Reddit — الإمارات السبع: علامات الحاجة إلى تقييم الشفط](https://www.reddit.com/user/maribsanitation1/comments/1yudi05/)
+- [TikTok — شفط البيارات في الشارقة: ما الذي يحدد تكلفة المعاينة؟](https://www.tiktok.com/@marab_elmadennh_ph/video/7722878926061620501)
+- [TikTok — شفط الصرف في رأس الخيمة: تجهيز طلب المعاينة](https://www.tiktok.com/@marab_elmadennh_ph/video/7722827070165912852)
+- [TikTok — متى تستفسر عن شفط البيارة؟](https://www.tiktok.com/@marab_elmadennh_ph/video/7722098574196100359)
