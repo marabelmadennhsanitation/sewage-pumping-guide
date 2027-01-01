@@ -75,3 +75,5 @@ Service visits are arranged subject to scope, access, availability and local req
 - [TikTok — شفط البيارات في الشارقة: ما الذي يحدد تكلفة المعاينة؟](https://www.tiktok.com/@marab_elmadennh_ph/video/7722878926061620501)
 - [TikTok — شفط الصرف في رأس الخيمة: تجهيز طلب المعاينة](https://www.tiktok.com/@marab_elmadennh_ph/video/7722827070165912852)
 - [TikTok — متى تستفسر عن شفط البيارة؟](https://www.tiktok.com/@marab_elmadennh_ph/video/7722098574196100359)
+
+- [LinkedIn — Sewage Pumping and Septic Tank Emptying in the UAE](https://www.linkedin.com/pulse/sewage-pumping-septic-tank-emptying-uae-complete-guide-elmadennh-6rfpf/)
